@@ -22,7 +22,7 @@ Hi, I'm **Ankush Kumawat** — a Full Stack and MERN developer who enjoys turnin
 
 <img src="https://skillicons.dev/icons?i=javascript,react,nodejs,express,mongodb,redux,tailwind,docker,redis,git,github&perline=6" alt="JavaScript, React, Node.js, Express, MongoDB, Redux Toolkit, Tailwind CSS, Docker, Redis, Git and GitHub" />
 <br />
-<img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=chainlink&logoColor=white" alt="LangChain" />
+<img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" alt="LangChain" />
 
 </div>
 
